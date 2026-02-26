@@ -1,0 +1,34 @@
+
+__pycache__
+wsl.exe
+venv/
+
+.idea/
+
+build/
+
+GWSL.spec
+
+GWSL_service.spec
+
+dist/
+
+GIMP/
+
+new_service_debug.py
+
+
+GIMP assets/
+
+VCXSRV/XWin.log
+
+VCXSRV/XWin.log.old
+
+blur lol.py
+GWSL-Source.code-workspace
+
+VCXSRV_old1-20-9-0/
+
+PUTTY_old/
+
+control.py
